@@ -1,5 +1,7 @@
 # DataLens
 
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 **DataLens** is an interactive, menu-driven data analysis application built with Python and pandas. It allows users to import CSV data, search and filter records, clean datasets, calculate descriptive statistics, and export the processed data without requiring a graphical interface.
 
 ## Features
@@ -180,4 +182,4 @@ The tests cover search, filtering, column conversion, cleaning operations, index
 
 ## License
 
-No license has been specified for this project. Add a `LICENSE` file if you intend to distribute or publish the application.
+This project is licensed under the MIT License. See the LICENSE file for details.
