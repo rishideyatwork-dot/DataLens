@@ -33,7 +33,7 @@
 
 - **Python 3**
 - **pandas** for data loading, manipulation, analysis, and export
-- **pytest** for automated unit tests
+
 
 ## Project Structure
 
@@ -51,7 +51,7 @@ project/
 
 - Python 3.9 or later recommended
 - pandas
-- pytest
+  
 
 For Excel export, pandas also requires a compatible Excel engine, such as `openpyxl`.
 
@@ -163,15 +163,6 @@ Supported formats are:
 
 If the generated filename already exists, the application asks whether it should be overwritten.
 
-## Running Tests
-
-Run the test suite from the project directory:
-
-```bash
-python -m pytest -q
-```
-
-The tests cover search, filtering, column conversion, cleaning operations, index resetting, and CSV export behaviour.
 
 ## Current Limitations
 
